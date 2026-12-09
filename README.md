@@ -78,6 +78,7 @@ Perpetual futures (perps) are the most traded instrument in crypto, with daily v
 - [PerpFinder Funding Rates](https://perpfinder.com/tools/funding-rates) — Live funding rates across all major perp DEXes.
 - [CoinGlass Funding](https://www.coinglass.com/FundingRate) — Aggregated funding rates across CEX and DEX.
 - [Coinalyze Funding](https://coinalyze.net/funding-rate) — Historical and real-time funding rate charts.
+- [SypherScore](https://sypherscore.com) — Real-time perp DEX funding-rate scanner, backtester, and public market-making cost-per-$1M (CPM) indexes.
 
 ## Liquidation Trackers
 
@@ -98,6 +99,7 @@ Perpetual futures (perps) are the most traded instrument in crypto, with daily v
 - [3Commas](https://3commas.io) — Trading bot platform with futures support.
 - [Mudrex](https://mudrex.com) — Algo trading platform for crypto futures.
 - [Jesse](https://jesse.trade) — Open-source Python framework for backtesting and live trading futures.
+- [Vesper by SypherScore](https://sypherscore.com/vesper) — Non-custodial browser market-making and delta-neutral bot for QFEX, Imperial (Solana), RISEx × Lighter RH, Ondo Perps, PopDEX, TxFlow and Hyperliquid HIP-3.
 
 ## APIs & Developer Tools
 
